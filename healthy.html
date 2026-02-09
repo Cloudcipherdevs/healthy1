@@ -1,0 +1,1718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="theme-color" content="#0D9488">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>NakuruCare Maternity & Hospital | SHA Accepted | Professional Healthcare Services</title>
+    <meta name="description" content="Professional maternity and healthcare services in Nakuru. SHA/SHIF accepted. Transparent pricing, specialist consultations, 24/7 emergency care.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-teal: #0D9488;
+            --primary-dark: #115E59;
+            --accent-coral: #FF6B6B;
+            --accent-gold: #F59E0B;
+            --neutral-50: #FAFAFA;
+            --neutral-100: #F5F5F5;
+            --neutral-200: #E5E5E5;
+            --neutral-700: #374151;
+            --neutral-900: #1F2937;
+            --success-green: #10B981;
+            --emergency-red: #DC2626;
+            --sha-blue: #1E40AF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        body {
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: var(--neutral-900);
+            line-height: 1.6;
+            background: var(--neutral-50);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Touch-friendly tap targets */
+        a, button, input, select, textarea {
+            -webkit-tap-highlight-color: rgba(13, 148, 136, 0.2);
+        }
+
+        @media (max-width: 768px) {
+            /* Ensure minimum touch target size of 44x44px on mobile */
+            .nav-links a,
+            .cta-primary,
+            .cta-secondary,
+            .whatsapp-option,
+            button,
+            input[type="submit"] {
+                min-height: 44px;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+
+        /* Header & Navigation */
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .top-banner {
+            background: linear-gradient(135deg, var(--sha-blue), var(--primary-teal));
+            color: white;
+            padding: 0.75rem 0;
+            text-align: center;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .top-banner strong {
+            color: var(--accent-gold);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .logo-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary-teal), var(--primary-dark));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .logo-text h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            color: var(--primary-dark);
+            font-weight: 700;
+        }
+
+        .logo-text p {
+            font-size: 0.75rem;
+            color: var(--neutral-700);
+            margin-top: -4px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--neutral-700);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-teal);
+        }
+
+        .emergency-btn {
+            background: var(--emergency-red);
+            color: white;
+            padding: 0.6rem 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            animation: pulse 2s infinite;
+        }
+
+        .emergency-btn:hover {
+            background: #B91C1C;
+            transform: scale(1.05);
+        }
+
+        @keyframes pulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.7); }
+            50% { box-shadow: 0 0 0 10px rgba(220, 38, 38, 0); }
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(13, 148, 136, 0.95), rgba(17, 94, 89, 0.95)),
+                        url('data:image/svg+xml,<svg width="1920" height="600" xmlns="http://www.w3.org/2000/svg"><rect fill="%230D9488" width="1920" height="600"/><circle cx="300" cy="100" r="150" fill="%23fff" opacity="0.05"/><circle cx="1600" cy="500" r="200" fill="%23fff" opacity="0.03"/></svg>');
+            background-size: cover;
+            padding: 4rem 2rem;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .hero-ctas {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .cta-primary, .cta-secondary {
+            padding: 1rem 2rem;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .cta-primary {
+            background: white;
+            color: var(--primary-teal);
+        }
+
+        .cta-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .cta-secondary {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            color: white;
+            border: 2px solid white;
+        }
+
+        .cta-secondary:hover {
+            background: white;
+            color: var(--primary-teal);
+        }
+
+        /* SHA Badge Section */
+        .sha-section {
+            background: linear-gradient(135deg, #1E40AF, #3B82F6);
+            padding: 3rem 2rem;
+            margin: 3rem auto;
+            max-width: 1200px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(30, 64, 175, 0.3);
+        }
+
+        .sha-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .sha-badge {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .sha-badge-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #1E40AF, #3B82F6);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 2rem;
+        }
+
+        .sha-badge h3 {
+            color: var(--sha-blue);
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .sha-info {
+            color: white;
+        }
+
+        .sha-info h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .sha-info ul {
+            list-style: none;
+        }
+
+        .sha-info li {
+            padding: 0.5rem 0;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .sha-info li::before {
+            content: "✓";
+            background: var(--success-green);
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        /* Services & Pricing Section */
+        .services-section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--primary-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .section-header p {
+            color: var(--neutral-700);
+            font-size: 1.1rem;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .price-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .price-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+            border-color: var(--primary-teal);
+        }
+
+        .price-card-header {
+            border-bottom: 2px solid var(--neutral-100);
+            padding-bottom: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .price-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--primary-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .price-range {
+            font-size: 1.5rem;
+            color: var(--primary-teal);
+            font-weight: 700;
+        }
+
+        .price-card ul {
+            list-style: none;
+            margin: 1.5rem 0;
+        }
+
+        .price-card li {
+            padding: 0.75rem 0;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            color: var(--neutral-700);
+        }
+
+        .price-card li::before {
+            content: "✓";
+            color: var(--success-green);
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .popular-badge {
+            background: var(--accent-gold);
+            color: white;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+
+        /* Specialist Calendar */
+        .calendar-section {
+            background: var(--neutral-100);
+            padding: 4rem 2rem;
+        }
+
+        .calendar-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .day-card {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            border-left: 5px solid var(--primary-teal);
+            box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+        }
+
+        .day-card.weekend {
+            border-left-color: var(--neutral-200);
+            opacity: 0.6;
+        }
+
+        .day-name {
+            font-weight: 700;
+            color: var(--primary-dark);
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .specialist-info {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .specialist-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.75rem;
+            background: var(--neutral-50);
+            border-radius: 8px;
+        }
+
+        .specialist-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--primary-teal), var(--primary-dark));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            flex-shrink: 0;
+        }
+
+        .specialist-details h4 {
+            font-size: 0.95rem;
+            color: var(--primary-dark);
+            font-weight: 600;
+        }
+
+        .specialist-details p {
+            font-size: 0.85rem;
+            color: var(--neutral-700);
+        }
+
+        /* Gallery Section */
+        .gallery-section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .gallery-card {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            height: 300px;
+            background: linear-gradient(135deg, #E0F2F1, #B2DFDB);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            padding: 1.5rem;
+            color: white;
+        }
+
+        .gallery-overlay h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.3rem;
+        }
+
+        /* Pre-Registration Form */
+        .registration-section {
+            background: linear-gradient(135deg, var(--primary-teal), var(--primary-dark));
+            padding: 4rem 2rem;
+            color: white;
+        }
+
+        .registration-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .registration-form {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 15px;
+            margin-top: 2rem;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            color: var(--neutral-700);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            padding: 0.9rem;
+            border: 2px solid var(--neutral-200);
+            border-radius: 8px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 1rem;
+            transition: all 0.3s;
+            width: 100%;
+        }
+
+        @media (max-width: 768px) {
+            .form-group input,
+            .form-group select,
+            .form-group textarea {
+                font-size: 16px; /* Prevents iOS zoom on focus */
+                padding: 1rem;
+            }
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-teal);
+            box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
+        }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .submit-btn {
+            background: var(--primary-teal);
+            color: white;
+            padding: 1rem 2.5rem;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        .submit-btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(13, 148, 136, 0.3);
+        }
+
+        /* Emergency Contact Section */
+        .emergency-section {
+            background: var(--emergency-red);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .emergency-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .emergency-content h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .emergency-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .emergency-call,
+        .emergency-directions {
+            padding: 1.2rem 2.5rem;
+            background: white;
+            color: var(--emergency-red);
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .emergency-call:hover,
+        .emergency-directions:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        /* WhatsApp Floating Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 999;
+        }
+
+        .whatsapp-btn {
+            width: 65px;
+            height: 65px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.4);
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 2rem;
+        }
+
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.6);
+        }
+
+        .whatsapp-menu {
+            position: absolute;
+            bottom: 80px;
+            right: 0;
+            background: white;
+            border-radius: 15px;
+            padding: 1rem;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            min-width: 280px;
+            opacity: 0;
+            transform: translateY(10px);
+            pointer-events: none;
+            transition: all 0.3s;
+        }
+
+        .whatsapp-menu.active {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: all;
+        }
+
+        .whatsapp-menu h4 {
+            color: var(--primary-dark);
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .whatsapp-option {
+            display: block;
+            padding: 0.9rem;
+            background: var(--neutral-50);
+            border-radius: 8px;
+            margin-bottom: 0.75rem;
+            text-decoration: none;
+            color: var(--neutral-900);
+            transition: all 0.3s;
+            font-weight: 500;
+        }
+
+        .whatsapp-option:hover {
+            background: var(--primary-teal);
+            color: white;
+            transform: translateX(5px);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--neutral-900);
+            color: white;
+            padding: 3rem 2rem 1.5rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            color: var(--accent-gold);
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-section a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--primary-teal);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            margin-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.6);
+        }
+
+        /* Mobile Menu */
+        .mobile-menu-btn {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        .mobile-menu-btn span {
+            width: 25px;
+            height: 3px;
+            background: var(--primary-dark);
+            transition: all 0.3s;
+            border-radius: 2px;
+        }
+
+        .mobile-menu-btn.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+
+        .mobile-menu-btn.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .mobile-menu-btn.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(7px, -6px);
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .mobile-menu-btn {
+                display: flex;
+            }
+
+            nav {
+                padding: 1rem;
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 145px;
+                left: 0;
+                right: 0;
+                background: white;
+                flex-direction: column;
+                padding: 1.5rem;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+                max-height: 0;
+                overflow: hidden;
+                transition: max-height 0.3s ease, padding 0.3s ease;
+                gap: 0;
+            }
+
+            .nav-links.active {
+                max-height: 400px;
+                padding: 1.5rem;
+            }
+
+            .nav-links li {
+                width: 100%;
+                text-align: center;
+                padding: 1rem 0;
+                border-bottom: 1px solid var(--neutral-100);
+            }
+
+            .nav-links li:last-child {
+                border-bottom: none;
+            }
+
+            .emergency-btn {
+                display: block;
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .top-banner {
+                font-size: 0.75rem;
+                padding: 0.5rem;
+            }
+
+            .logo-text h1 {
+                font-size: 1.2rem;
+            }
+
+            .logo-icon {
+                width: 40px;
+                height: 40px;
+                font-size: 1.2rem;
+            }
+
+            .hero {
+                padding: 2rem 1rem;
+                margin-top: 145px;
+                height: auto;
+                min-height: 60vh;
+            }
+
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+
+            .hero-ctas {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .cta-primary, .cta-secondary {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .sha-section {
+                margin: 1.5rem 1rem;
+                padding: 2rem 1rem;
+            }
+
+            .sha-content {
+                grid-template-columns: 1fr;
+            }
+
+            .section-header h2 {
+                font-size: 1.8rem;
+            }
+
+            .section-header p {
+                font-size: 1rem;
+            }
+
+            .pricing-grid,
+            .calendar-grid,
+            .gallery-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+                padding: 0 1rem;
+            }
+
+            .services-section,
+            .gallery-section {
+                padding: 3rem 1rem;
+            }
+
+            .calendar-section {
+                padding: 3rem 1rem;
+            }
+
+            .price-card,
+            .day-card {
+                padding: 1.5rem;
+            }
+
+            .price-card h3 {
+                font-size: 1.5rem;
+            }
+
+            .emergency-section {
+                padding: 2rem 1rem;
+            }
+
+            .emergency-content h2 {
+                font-size: 1.8rem;
+            }
+
+            .emergency-buttons {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .emergency-call,
+            .emergency-directions {
+                width: 100%;
+                justify-content: center;
+                padding: 1rem;
+                font-size: 1rem;
+            }
+
+            .registration-section {
+                padding: 3rem 1rem;
+            }
+
+            .registration-form {
+                padding: 1.5rem;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                padding: 0 1rem;
+            }
+
+            .whatsapp-float {
+                bottom: 20px;
+                right: 20px;
+                z-index: 999;
+            }
+
+            .whatsapp-btn {
+                width: 55px;
+                height: 55px;
+                font-size: 1.7rem;
+            }
+
+            .whatsapp-menu {
+                right: 0;
+                left: auto;
+                min-width: 260px;
+                bottom: 75px;
+                max-width: calc(100vw - 40px);
+            }
+
+            .whatsapp-option {
+                font-size: 0.9rem;
+                padding: 1rem;
+            }
+
+            .gallery-card {
+                height: 250px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h2 {
+                font-size: 1.5rem;
+                line-height: 1.3;
+            }
+
+            .hero-subtitle {
+                font-size: 0.9rem;
+            }
+
+            .section-header h2 {
+                font-size: 1.5rem;
+            }
+
+            .price-range {
+                font-size: 1.3rem;
+            }
+
+            .sha-info h3 {
+                font-size: 1.5rem;
+            }
+
+            .emergency-content h2 {
+                font-size: 1.5rem;
+            }
+
+            .cta-primary, .cta-secondary {
+                padding: 0.9rem 1.5rem;
+                font-size: 0.95rem;
+            }
+
+            .whatsapp-menu {
+                min-width: 240px;
+                left: 20px;
+                right: 20px;
+                width: calc(100vw - 40px);
+            }
+
+            .price-card,
+            .day-card {
+                padding: 1.25rem;
+            }
+
+            .specialist-item {
+                padding: 0.6rem;
+            }
+
+            .specialist-details h4 {
+                font-size: 0.9rem;
+            }
+
+            .specialist-details p {
+                font-size: 0.8rem;
+            }
+
+            .gallery-card {
+                height: 200px;
+            }
+
+            .gallery-overlay {
+                padding: 1rem;
+            }
+
+            .gallery-overlay h3 {
+                font-size: 1.1rem;
+            }
+
+            .emergency-call,
+            .emergency-directions {
+                padding: 0.9rem 1rem;
+                font-size: 0.95rem;
+            }
+        }
+
+        /* Success message */
+        .success-message {
+            background: var(--success-green);
+            color: white;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+            display: none;
+            animation: slideIn 0.3s ease;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="top-banner">
+            ✓ <strong>SHA/SHIF ACCEPTED HERE</strong> | Government Insurance Approved | Walk-ins Welcome
+        </div>
+        <nav>
+            <div class="logo">
+                <div class="logo-icon">⚕️</div>
+                <div class="logo-text">
+                    <h1>NakuruCare</h1>
+                    <p>Maternity & Hospital</p>
+                </div>
+            </div>
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#calendar">Specialists</a></li>
+                <li><a href="#gallery">Facility</a></li>
+                <li><a href="#emergency" class="emergency-btn">🚨 Emergency</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Professional Healthcare You Can Trust</h2>
+            <p class="hero-subtitle">Modern maternity care, specialist consultations, and 24/7 emergency services in the heart of Nakuru. SHA/SHIF accepted.</p>
+            <div class="hero-ctas">
+                <a href="#registration" class="cta-primary">📝 Pre-Register Online</a>
+                <a href="#pricing" class="cta-secondary">💰 View Transparent Pricing</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SHA Section -->
+    <section class="sha-section">
+        <div class="sha-content">
+            <div class="sha-badge">
+                <div class="sha-badge-icon">🛡️</div>
+                <h3>SHA/SHIF</h3>
+                <p style="color: var(--neutral-700); font-weight: 600;">Officially Accredited</p>
+                <p style="color: var(--neutral-700); font-size: 0.9rem; margin-top: 0.5rem;">Social Health Authority Approved Provider</p>
+            </div>
+            <div class="sha-info">
+                <h3>What This Means for You</h3>
+                <ul>
+                    <li>No upfront payment for government-insured patients</li>
+                    <li>Direct SHA billing for maternity packages</li>
+                    <li>Full compliance with 2024-2025 healthcare reforms</li>
+                    <li>Bring your SHA card and ID - that's all you need</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Pricing Section -->
+    <section class="services-section" id="pricing">
+        <div class="section-header">
+            <h2>Transparent Pricing</h2>
+            <p>No hidden costs. Know exactly what you'll pay before you arrive.</p>
+        </div>
+
+        <div class="pricing-grid">
+            <div class="price-card">
+                <div class="price-card-header">
+                    <span class="popular-badge">Most Popular</span>
+                    <h3>Normal Delivery</h3>
+                    <div class="price-range">KSh 15,000 - 25,000</div>
+                </div>
+                <ul>
+                    <li>Pre-delivery check-up & admission</li>
+                    <li>24-hour monitoring during labor</li>
+                    <li>Delivery by qualified midwife/nurse</li>
+                    <li>2-night stay in shared ward</li>
+                    <li>Newborn examination & vaccinations</li>
+                    <li>Breastfeeding support & counseling</li>
+                    <li>Post-delivery check-up before discharge</li>
+                </ul>
+            </div>
+
+            <div class="price-card">
+                <div class="price-card-header">
+                    <h3>Caesarean Section</h3>
+                    <div class="price-range">KSh 45,000 - 65,000</div>
+                </div>
+                <ul>
+                    <li>Pre-operative assessment</li>
+                    <li>Theater charges & surgical equipment</li>
+                    <li>Anesthesia (spinal/epidural)</li>
+                    <li>Gynecologist & surgical team</li>
+                    <li>3-night stay in private/shared ward</li>
+                    <li>Post-operative care & medications</li>
+                    <li>Newborn care & monitoring</li>
+                    <li>Follow-up consultation included</li>
+                </ul>
+            </div>
+
+            <div class="price-card">
+                <div class="price-card-header">
+                    <h3>Antenatal Care (ANC)</h3>
+                    <div class="price-range">KSh 2,500 per visit</div>
+                </div>
+                <ul>
+                    <li>Doctor consultation & examination</li>
+                    <li>Blood pressure & weight monitoring</li>
+                    <li>Ultrasound scan (if needed)</li>
+                    <li>Lab tests: Blood group, hemoglobin, urinalysis</li>
+                    <li>Nutrition & exercise counseling</li>
+                    <li>Maternity record book</li>
+                    <li>HIV/Syphilis screening</li>
+                </ul>
+                <p style="margin-top: 1rem; font-weight: 600; color: var(--primary-teal);">📅 ANC Clinic: Every Tuesday & Thursday, 9 AM - 4 PM</p>
+            </div>
+
+            <div class="price-card">
+                <div class="price-card-header">
+                    <h3>Child Wellness</h3>
+                    <div class="price-range">KSh 500 - 1,500</div>
+                </div>
+                <ul>
+                    <li>Growth monitoring (height, weight, head circumference)</li>
+                    <li>Developmental milestones assessment</li>
+                    <li>Immunizations (per government schedule)</li>
+                    <li>Vitamin A supplementation</li>
+                    <li>Deworming</li>
+                    <li>Mother-baby health education</li>
+                </ul>
+                <p style="margin-top: 1rem; font-weight: 600; color: var(--primary-teal);">📅 Immunization Days: Every Monday & Wednesday, 8 AM - 1 PM</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialist Calendar Section -->
+    <section class="calendar-section" id="calendar">
+        <div class="calendar-container">
+            <div class="section-header">
+                <h2>Weekly Specialist Schedule</h2>
+                <p>Book your appointment on the right day to see our visiting specialists</p>
+            </div>
+
+            <div class="calendar-grid">
+                <div class="day-card">
+                    <div class="day-name">Monday</div>
+                    <div class="specialist-info">
+                        <div class="specialist-item">
+                            <div class="specialist-icon">👶</div>
+                            <div class="specialist-details">
+                                <h4>Child Wellness Clinic</h4>
+                                <p>8:00 AM - 1:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="specialist-item">
+                            <div class="specialist-icon">🩺</div>
+                            <div class="specialist-details">
+                                <h4>General Practice</h4>
+                                <p>9:00 AM - 5:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day-card">
+                    <div class="day-name">Tuesday</div>
+                    <div class="specialist-info">
+                        <div class="specialist-item">
+                            <div class="specialist-icon">🤰</div>
+                            <div class="specialist-details">
+                                <h4>Dr. Jane Wanjiru - Gynecologist</h4>
+                                <p>10:00 AM - 4:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="specialist-item">
+                            <div class="specialist-icon">📋</div>
+                            <div class="specialist-details">
+                                <h4>ANC Clinic</h4>
+                                <p>9:00 AM - 4:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day-card">
+                    <div class="day-name">Wednesday</div>
+                    <div class="specialist-info">
+                        <div class="specialist-item">
+                            <div class="specialist-icon">👶</div>
+                            <div class="specialist-details">
+                                <h4>Immunization Clinic</h4>
+                                <p>8:00 AM - 1:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="specialist-item">
+                            <div class="specialist-icon">👨‍⚕️</div>
+                            <div class="specialist-details">
+                                <h4>Dr. Peter Kamau - Pediatrician</h4>
+                                <p>2:00 PM - 6:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day-card">
+                    <div class="day-name">Thursday</div>
+                    <div class="specialist-info">
+                        <div class="specialist-item">
+                            <div class="specialist-icon">📋</div>
+                            <div class="specialist-details">
+                                <h4>ANC Clinic</h4>
+                                <p>9:00 AM - 4:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="specialist-item">
+                            <div class="specialist-icon">🔬</div>
+                            <div class="specialist-details">
+                                <h4>Laboratory Services</h4>
+                                <p>7:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day-card">
+                    <div class="day-name">Friday</div>
+                    <div class="specialist-info">
+                        <div class="specialist-item">
+                            <div class="specialist-icon">🤰</div>
+                            <div class="specialist-details">
+                                <h4>Dr. Sarah Muthoni - Gynecologist</h4>
+                                <p>9:00 AM - 3:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="specialist-item">
+                            <div class="specialist-icon">💊</div>
+                            <div class="specialist-details">
+                                <h4>Pharmacy Services</h4>
+                                <p>8:00 AM - 7:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day-card weekend">
+                    <div class="day-name">Saturday</div>
+                    <div class="specialist-info">
+                        <div class="specialist-item">
+                            <div class="specialist-icon">🚨</div>
+                            <div class="specialist-details">
+                                <h4>Emergency Services Only</h4>
+                                <p>24/7 Available</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day-card weekend">
+                    <div class="day-name">Sunday</div>
+                    <div class="specialist-info">
+                        <div class="specialist-item">
+                            <div class="specialist-icon">🚨</div>
+                            <div class="specialist-details">
+                                <h4>Emergency Services Only</h4>
+                                <p>24/7 Available</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery">
+        <div class="section-header">
+            <h2>Our Modern Facility</h2>
+            <p>Tour our clean, well-equipped hospital before your visit</p>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-card">
+                <div class="gallery-overlay">
+                    <h3>🏥 Reception & Waiting Area</h3>
+                    <p>Comfortable, air-conditioned waiting lounge</p>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <div class="gallery-overlay">
+                    <h3>🛏️ Maternity Wards</h3>
+                    <p>Private & shared rooms available</p>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <div class="gallery-overlay">
+                    <h3>🔬 Modern Laboratory</h3>
+                    <p>Fast, accurate test results</p>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <div class="gallery-overlay">
+                    <h3>💊 Well-Stocked Pharmacy</h3>
+                    <p>All essential medications available</p>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <div class="gallery-overlay">
+                    <h3>⚕️ Delivery Rooms</h3>
+                    <p>Sterile, modern birthing facilities</p>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <div class="gallery-overlay">
+                    <h3>👶 Newborn Care Unit</h3>
+                    <p>Professional baby monitoring</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pre-Registration Section -->
+    <section class="registration-section" id="registration">
+        <div class="registration-container">
+            <div class="section-header">
+                <h2>Pre-Register Online</h2>
+                <p style="color: rgba(255,255,255,0.9);">Save time when you arrive - your file will be ready at reception</p>
+            </div>
+
+            <form class="registration-form" id="preRegForm">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" required placeholder="John Doe">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="idNumber">ID Number *</label>
+                        <input type="text" id="idNumber" required placeholder="12345678">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" required placeholder="0712345678">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="insurance">Insurance Type *</label>
+                        <select id="insurance" required>
+                            <option value="">Select Insurance</option>
+                            <option value="sha">SHA/SHIF</option>
+                            <option value="nhif">NHIF (Old)</option>
+                            <option value="private">Private Insurance</option>
+                            <option value="cash">Cash Payment</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="reason">Reason for Visit *</label>
+                        <select id="reason" required>
+                            <option value="">Select Service</option>
+                            <option value="anc">Antenatal Care (ANC)</option>
+                            <option value="delivery">Maternity/Delivery</option>
+                            <option value="emergency">Emergency</option>
+                            <option value="specialist">Specialist Consultation</option>
+                            <option value="immunization">Child Immunization</option>
+                            <option value="general">General Check-up</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="notes">Additional Notes (Optional)</label>
+                        <textarea id="notes" rows="3" placeholder="Any special requests or medical history we should know..."></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">✓ Complete Pre-Registration</button>
+                
+                <div class="success-message" id="successMsg">
+                    ✓ Registration successful! We'll see you soon. Please bring your ID and insurance card.
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Emergency Contact Section -->
+    <section class="emergency-section" id="emergency">
+        <div class="emergency-content">
+            <h2>🚨 24/7 Emergency Services</h2>
+            <p style="font-size: 1.2rem; margin-top: 1rem;">Maternity emergencies, accidents, and urgent care available round the clock</p>
+            
+            <div class="emergency-buttons">
+                <a href="tel:+254712345678" class="emergency-call">
+                    📞 Call Now: 0712 345 678
+                </a>
+                <a href="https://maps.google.com/?q=NakuruCare+Hospital" target="_blank" class="emergency-directions">
+                    🗺️ Get Directions
+                </a>
+            </div>
+
+            <p style="margin-top: 2rem; font-size: 1rem;">Located on Kenyatta Avenue, opposite Nakuru Law Courts</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>NakuruCare Hospital</h3>
+                <p>Professional healthcare services in Nakuru since 2010</p>
+                <p style="margin-top: 1rem;">📍 Kenyatta Avenue, Nakuru<br>
+                📞 0712 345 678 / 0733 456 789<br>
+                ✉️ info@nakurucare.co.ke</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#calendar">Specialist Schedule</a></li>
+                    <li><a href="#gallery">Facility Tour</a></li>
+                    <li><a href="#registration">Pre-Register</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li>Maternity Care</li>
+                    <li>Antenatal Clinic (ANC)</li>
+                    <li>Child Wellness</li>
+                    <li>Immunization</li>
+                    <li>Laboratory Services</li>
+                    <li>Emergency Care</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Opening Hours</h3>
+                <ul>
+                    <li>Mon - Fri: 8:00 AM - 6:00 PM</li>
+                    <li>Saturday: 9:00 AM - 2:00 PM</li>
+                    <li>Sunday: Emergency Only</li>
+                    <li style="margin-top: 1rem; color: var(--accent-gold);">🚨 24/7 Emergency Services</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 NakuruCare Maternity & Hospital. All rights reserved. | SHA Accredited Healthcare Provider</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="whatsapp-float">
+        <div class="whatsapp-menu" id="whatsappMenu">
+            <h4>How can we help?</h4>
+            <a href="https://wa.me/254712345678?text=Hi,%20I'd%20like%20to%20book%20an%20appointment" class="whatsapp-option">
+                📅 Book an Appointment
+            </a>
+            <a href="https://wa.me/254712345678?text=Hi,%20I'd%20like%20to%20ask%20about%20maternity%20packages" class="whatsapp-option">
+                🤰 Ask About Maternity Packages
+            </a>
+            <a href="https://wa.me/254712345678?text=EMERGENCY:%20I%20need%20urgent%20help!" class="whatsapp-option">
+                🚨 Emergency/Ambulance
+            </a>
+            <a href="https://wa.me/254712345678?text=Hi,%20I'd%20like%20to%20know%20more%20about%20your%20services" class="whatsapp-option">
+                💬 General Inquiry
+            </a>
+        </div>
+        <div class="whatsapp-btn" id="whatsappBtn">
+            💬
+        </div>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenuBtn.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenuBtn.classList.remove('active');
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // WhatsApp Menu Toggle
+        const whatsappBtn = document.getElementById('whatsappBtn');
+        const whatsappMenu = document.getElementById('whatsappMenu');
+
+        whatsappBtn.addEventListener('click', () => {
+            whatsappMenu.classList.toggle('active');
+        });
+
+        // Close WhatsApp menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!whatsappBtn.contains(e.target) && !whatsappMenu.contains(e.target)) {
+                whatsappMenu.classList.remove('active');
+            }
+        });
+
+        // Form Submission
+        const preRegForm = document.getElementById('preRegForm');
+        const successMsg = document.getElementById('successMsg');
+
+        preRegForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = {
+                name: document.getElementById('fullName').value,
+                id: document.getElementById('idNumber').value,
+                phone: document.getElementById('phone').value,
+                insurance: document.getElementById('insurance').value,
+                reason: document.getElementById('reason').value,
+                notes: document.getElementById('notes').value
+            };
+
+            // Here you would normally send this data to your server
+            console.log('Form submitted:', formData);
+
+            // Show success message
+            successMsg.classList.add('show');
+
+            // Reset form
+            preRegForm.reset();
+
+            // Hide success message after 5 seconds
+            setTimeout(() => {
+                successMsg.classList.remove('show');
+            }, 5000);
+
+            // Optional: Send WhatsApp notification to hospital
+            const whatsappText = `New Pre-Registration:
+Name: ${formData.name}
+ID: ${formData.id}
+Phone: ${formData.phone}
+Insurance: ${formData.insurance}
+Reason: ${formData.reason}
+Notes: ${formData.notes}`;
+            
+            // Uncomment to auto-notify hospital via WhatsApp
+            // window.open(`https://wa.me/254712345678?text=${encodeURIComponent(whatsappText)}`, '_blank');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all price cards and day cards
+        document.querySelectorAll('.price-card, .day-card, .gallery-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'all 0.6s ease';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
