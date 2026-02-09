@@ -36,11 +36,15 @@
         html {
             scroll-behavior: smooth;
             overflow-x: hidden;
+            width: 100%;
+            max-width: 100vw;
         }
 
         body {
             overflow-x: hidden;
             width: 100%;
+            max-width: 100vw;
+            position: relative;
         }
 
         body {
@@ -79,6 +83,7 @@
             position: sticky;
             top: 0;
             z-index: 1000;
+            width: 100%;
         }
 
         .top-banner {
@@ -88,6 +93,7 @@
             text-align: center;
             font-size: 0.9rem;
             font-weight: 500;
+            width: 100%;
         }
 
         .top-banner strong {
@@ -102,6 +108,7 @@
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
+            width: 100%;
         }
 
         .logo {
@@ -250,6 +257,7 @@
             max-width: 1200px;
             border-radius: 20px;
             box-shadow: 0 10px 40px rgba(30, 64, 175, 0.3);
+            width: calc(100% - 4rem);
         }
 
         .sha-content {
@@ -324,11 +332,13 @@
             padding: 4rem 2rem;
             max-width: 1200px;
             margin: 0 auto;
+            width: 100%;
         }
 
         .section-header {
             text-align: center;
             margin-bottom: 3rem;
+            width: 100%;
         }
 
         .section-header h2 {
@@ -348,6 +358,8 @@
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 2rem;
             margin-top: 2rem;
+            width: 100%;
+            max-width: 100%;
         }
 
         .price-card {
@@ -419,11 +431,13 @@
         .calendar-section {
             background: var(--neutral-100);
             padding: 4rem 2rem;
+            width: 100%;
         }
 
         .calendar-container {
             max-width: 1200px;
             margin: 0 auto;
+            width: 100%;
         }
 
         .calendar-grid {
@@ -431,6 +445,7 @@
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 1.5rem;
             margin-top: 2rem;
+            width: 100%;
         }
 
         .day-card {
@@ -496,6 +511,7 @@
             padding: 4rem 2rem;
             max-width: 1200px;
             margin: 0 auto;
+            width: 100%;
         }
 
         .gallery-grid {
@@ -503,6 +519,7 @@
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 1.5rem;
             margin-top: 2rem;
+            width: 100%;
         }
 
         .gallery-card {
@@ -534,11 +551,13 @@
             background: linear-gradient(135deg, var(--primary-teal), var(--primary-dark));
             padding: 4rem 2rem;
             color: white;
+            width: 100%;
         }
 
         .registration-container {
             max-width: 800px;
             margin: 0 auto;
+            width: 100%;
         }
 
         .registration-form {
@@ -546,12 +565,14 @@
             padding: 2.5rem;
             border-radius: 15px;
             margin-top: 2rem;
+            width: 100%;
         }
 
         .form-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 1.5rem;
+            width: 100%;
         }
 
         .form-group {
@@ -625,11 +646,13 @@
             color: white;
             padding: 3rem 2rem;
             text-align: center;
+            width: 100%;
         }
 
         .emergency-content {
             max-width: 800px;
             margin: 0 auto;
+            width: 100%;
         }
 
         .emergency-content h2 {
@@ -672,7 +695,7 @@
             position: fixed;
             bottom: 30px;
             right: 30px;
-            z-index: 999;
+            z-index: 9999;
         }
 
         .whatsapp-btn {
@@ -687,6 +710,7 @@
             cursor: pointer;
             transition: all 0.3s;
             font-size: 2rem;
+            border: 3px solid white;
         }
 
         .whatsapp-btn:hover {
@@ -696,17 +720,19 @@
 
         .whatsapp-menu {
             position: absolute;
-            bottom: 80px;
+            bottom: 85px;
             right: 0;
             background: white;
             border-radius: 15px;
             padding: 1rem;
             box-shadow: 0 10px 40px rgba(0,0,0,0.2);
             min-width: 280px;
+            max-width: 320px;
             opacity: 0;
             transform: translateY(10px);
             pointer-events: none;
             transition: all 0.3s;
+            border: 1px solid var(--neutral-200);
         }
 
         .whatsapp-menu.active {
@@ -719,6 +745,8 @@
             color: var(--primary-dark);
             margin-bottom: 1rem;
             font-size: 1.1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--neutral-100);
         }
 
         .whatsapp-option {
@@ -733,6 +761,10 @@
             font-weight: 500;
         }
 
+        .whatsapp-option:last-child {
+            margin-bottom: 0;
+        }
+
         .whatsapp-option:hover {
             background: var(--primary-teal);
             color: white;
@@ -744,6 +776,7 @@
             background: var(--neutral-900);
             color: white;
             padding: 3rem 2rem 1.5rem;
+            width: 100%;
         }
 
         .footer-content {
@@ -752,6 +785,7 @@
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 2rem;
+            width: 100%;
         }
 
         .footer-section h3 {
@@ -906,6 +940,8 @@
             .sha-section {
                 margin: 1.5rem 1rem;
                 padding: 2rem 1rem;
+                width: calc(100% - 2rem);
+                border-radius: 15px;
             }
 
             .sha-content {
@@ -925,7 +961,8 @@
             .gallery-grid {
                 grid-template-columns: 1fr;
                 gap: 1.5rem;
-                padding: 0 1rem;
+                padding: 0;
+                width: 100%;
             }
 
             .services-section,
@@ -983,31 +1020,45 @@
                 grid-template-columns: 1fr;
                 gap: 2rem;
                 padding: 0 1rem;
+                width: 100%;
+            }
+
+            footer {
+                padding-bottom: 100px;
             }
 
             .whatsapp-float {
-                bottom: 20px;
-                right: 20px;
-                z-index: 999;
+                bottom: 15px;
+                right: 15px;
+                z-index: 9999;
             }
 
             .whatsapp-btn {
-                width: 55px;
-                height: 55px;
-                font-size: 1.7rem;
+                width: 60px;
+                height: 60px;
+                font-size: 1.8rem;
+                border: 2px solid white;
             }
 
             .whatsapp-menu {
                 right: 0;
                 left: auto;
-                min-width: 260px;
-                bottom: 75px;
-                max-width: calc(100vw - 40px);
+                min-width: 280px;
+                max-width: calc(100vw - 30px);
+                bottom: 78px;
             }
 
             .whatsapp-option {
                 font-size: 0.9rem;
                 padding: 1rem;
+            }
+
+            /* Add padding to sections so WhatsApp doesn't overlap content */
+            .emergency-section,
+            .registration-section,
+            .gallery-section,
+            footer {
+                padding-bottom: 100px;
             }
 
             .gallery-card {
@@ -1046,11 +1097,32 @@
                 font-size: 0.95rem;
             }
 
+            .whatsapp-float {
+                bottom: 12px;
+                right: 12px;
+            }
+
+            .whatsapp-btn {
+                width: 56px;
+                height: 56px;
+                font-size: 1.6rem;
+            }
+
             .whatsapp-menu {
-                min-width: 240px;
-                left: 20px;
-                right: 20px;
-                width: calc(100vw - 40px);
+                min-width: 260px;
+                max-width: calc(100vw - 24px);
+                right: 0;
+                bottom: 74px;
+                padding: 0.9rem;
+            }
+
+            .whatsapp-menu h4 {
+                font-size: 1rem;
+            }
+
+            .whatsapp-option {
+                font-size: 0.85rem;
+                padding: 0.85rem;
             }
 
             .price-card,
